@@ -1,6 +1,6 @@
 # Marketplace
 
-Static HTML/SCSS front-end templates for a multi-vendor marketplace. Buyers browse and purchase from seller stores, sellers manage products and orders, and promoters list shows or events. These are front-end only: no back end, and the data on the pages is placeholder content.
+Static HTML/SCSS front-end for a multi-vendor marketplace. Buyers browse and purchase from seller stores, sellers manage products and orders, and promoters list shows or events. These are front-end only: no back end, and the data on the pages is placeholder content.
 
 ## Pages
 
